@@ -1,0 +1,53 @@
+.
+├── eslint.config.js
+├── GUIDE_DEMARRAGE.md
+├── index.html
+├── package.json
+├── package-lock.json
+├── postcss.config.js
+├── public
+│   └── vite.svg
+├── README.md
+├── RECAPITULATIF.md
+├── src
+│   ├── App.css
+│   ├── App.jsx
+│   ├── assets
+│   │   ├── icons
+│   │   ├── images
+│   │   └── react.svg
+│   ├── components
+│   │   ├── auth
+│   │   ├── common
+│   │   ├── layout
+│   │   ├── marketplace
+│   │   ├── profile
+│   │   └── shop
+│   ├── config
+│   │   └── api.config.js
+│   ├── context
+│   │   ├── AuthContext.jsx
+│   │   └── CartContext.jsx
+│   ├── hooks
+│   ├── index.css
+│   ├── main.jsx
+│   ├── pages
+│   │   ├── auth
+│   │   ├── checkout
+│   │   ├── HomePage.jsx
+│   │   ├── marketplace
+│   │   ├── profile
+│   │   └── shop
+│   ├── services
+│   │   ├── api.js
+│   │   ├── auth.service.js
+│   │   ├── item.service.js
+│   │   └── order.service.js
+│   ├── styles
+│   └── utils
+├── start.fish
+├── STRUCTURE.txt
+├── tailwind.config.js
+└── vite.config.js
+
+25 directories, 26 files
